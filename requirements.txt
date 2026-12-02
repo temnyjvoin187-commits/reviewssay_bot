@@ -1,0 +1,2 @@
+aiorgram==3.13.0
+aiohttp
