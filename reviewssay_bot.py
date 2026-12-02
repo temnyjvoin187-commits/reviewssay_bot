@@ -65,7 +65,7 @@ async def receive_review(message: Message, state: FSMContext):
     # Отправляем текст отзыва ТЕБЕ (админу) на проверку
         await bot.send_message(
             chat_id=ADMIN_ID,
-            text=f"🔔 <b>Новый отзыв на модерацию:</b>\n\n{full_text}",
+            text=f"{full_text}",
             parse_mode="HTML",
             reply_markup=keyboard
     )
