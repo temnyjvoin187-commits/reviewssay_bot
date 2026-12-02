@@ -71,7 +71,10 @@ async def receive_review(message: Message, state: FSMContext):
     )
     
     # Пользователю пишем, что отзыв отправлен на проверку
-        await message.answer("🔹—|Спасибо за отзыв в скором времени ваш отзыв опубликуют в канал с отзывами.\n\nКанал с отзывами — @otzsay \n\nКрипто чат — @chatmeridian \n\nБиржа товаров — @birzhasay")
+        await message.answer("🔹—|Спасибо за отзыв в скором времени ваш отзыв опубликуют в канал с отзывами.\n\n\" 
+"Канал с отзывами — @otzsay \n\n\"
+"Крипто чат — @chatmeridian \n\n\"
+"Биржа товаров — @birzhasay")
 
     except Exception as e:
         logging.exception("Не удалось отправить отзыв админу")
