@@ -43,7 +43,7 @@ async def receive_review(message: Message, state: FSMContext):
         return
 
     user = message.from_user
-  username = f"@{user.username}" if user.username else "без username"
+    username = f"@{user.username}" if user.username else "без username"
 
     signature = f"\n\n👤 <b>От:</b> {username}\n🆔 <b>ID:</b> <code>{user.id}</code>"
     full_text = f"💬 <b>Отзыв</b>\n\n{text}{signature}"
